@@ -1,7 +1,7 @@
 [
   {
     "domain": "neodb.social",
-    "version": "4.0.4 (compatible; NeoDB 0.21.1.1-3a62911-20261201133337)",
+    "version": "4.0.4 (compatible; NeoDB 0.21.1.2-20fd328-20261201221018)",
     "description": "Reviews about book, film, music, podcast and game.",
     "languages": [
       "en"
@@ -16,7 +16,7 @@
     "proxied_thumbnail": "https://neodb.social/m/config/2026/9/4/kOP4N3AMFC4hJn_UCH5ObHKsiTk.png",
     "blurhash": "",
     "icon": "https://neodb.social/s/img/icon.png",
-    "total_users": 37655,
+    "total_users": 37677,
     "last_week_users": 0,
     "approval_required": false,
     "language": "en",
@@ -27,7 +27,7 @@
   },
   {
     "domain": "eggplant.place",
-    "version": "4.0.4 (compatible; NeoDB main-20fd328-20261201152711)",
+    "version": "4.0.4 (compatible; NeoDB main-c3673f6-20261202144211)",
     "description": "Reviews about book, film, music, podcast and game.",
     "languages": [
       "en"

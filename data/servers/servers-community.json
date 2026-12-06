@@ -104,6 +104,32 @@
     "logo": "https://git.o00o.lol/admin/image-garage/raw/branch/main/logo.png"
   },
   {
+    "domain": "crititeca.illustietor.com",
+    "version": "4.0.4 (compatible; NeoDB 0.21.2-baed8f8-20261203145936)",
+    "description": "Una plataforma para llevar un seguimiento y reseñar libros, series, películas, música, podcast y juegos.",
+    "languages": [
+      "en"
+    ],
+    "display_languages": [
+      "English"
+    ],
+    "region": "",
+    "categories": [
+      "general"
+    ],
+    "proxied_thumbnail": "https://crititeca.illustietor.com/static/img/fjords-banner-600.fa337a5055b6.jpg",
+    "blurhash": "",
+    "icon": "https://crititeca.illustietor.com/icon.svg",
+    "total_users": 4,
+    "last_week_users": 0,
+    "approval_required": false,
+    "language": "en",
+    "display_language": "English",
+    "category": "general",
+    "title": "Illustietor Crititeca",
+    "logo": "https://crititeca.illustietor.com/icon.png"
+  },
+  {
     "domain": "film.upstairs.cn",
     "version": "neodb/0.12.9-cccec03-9fc8408-20260201190749",
     "description": "Reviews about book, film, music, podcast and game.",
@@ -129,23 +155,6 @@
     "category": "general",
     "title": "Upstairs Film",
     "logo": "https://film.upstairs.cn/logo.png"
-  },
-  {
-    "domain": "crititeca.illustietor.com",
-    "version": "",
-    "title": "Illustietor Crititeca",
-    "description": "",
-    "languages": [],
-    "display_languages": [],
-    "region": "",
-    "categories": [],
-    "proxied_thumbnail": "https://neodb.internal/placeholder",
-    "blurhash": "",
-    "total_users": 0,
-    "last_week_users": 0,
-    "approval_required": false,
-    "language": "",
-    "category": ""
   },
   {
     "domain": "db.casually.cat",

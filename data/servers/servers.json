@@ -16,7 +16,7 @@
     "proxied_thumbnail": "https://neodb.social/m/config/2026/9/4/kOP4N3AMFC4hJn_UCH5ObHKsiTk.png",
     "blurhash": "",
     "icon": "https://neodb.social/s/img/icon.png",
-    "total_users": 38062,
+    "total_users": 38097,
     "last_week_users": 0,
     "approval_required": false,
     "language": "en",
@@ -42,7 +42,7 @@
     "proxied_thumbnail": "https://eggplant.place/m/config/2024/1/15/zSi9h6bAWx05WG0QFjRglP47HCs.webp",
     "blurhash": "",
     "icon": "https://eggplant.place/logo2.png",
-    "total_users": 993,
+    "total_users": 994,
     "last_week_users": 0,
     "approval_required": false,
     "language": "en",
@@ -105,7 +105,7 @@
   },
   {
     "domain": "fantastika.social",
-    "version": "4.0.4 (compatible; NeoDB 0.20.2-ae8cb5f-20261111222934)",
+    "version": "4.0.4 (compatible; NeoDB 0.22.0-5b02604-20261205181431)",
     "description": "Comunidad hispanohablante de NeoDB para registrar, valorar y compartir libros, películas, música, juegos y podcasts.",
     "languages": [
       "en"

@@ -16,7 +16,7 @@
     "proxied_thumbnail": "https://neodb.social/m/config/2026/9/4/kOP4N3AMFC4hJn_UCH5ObHKsiTk.png",
     "blurhash": "",
     "icon": "https://neodb.social/s/img/icon.png",
-    "total_users": 38221,
+    "total_users": 38244,
     "last_week_users": 0,
     "approval_required": false,
     "language": "en",
@@ -27,7 +27,7 @@
   },
   {
     "domain": "eggplant.place",
-    "version": "4.0.4 (compatible; NeoDB main-67f3d53-20261210041559)",
+    "version": "4.0.4 (compatible; NeoDB main-dd44391-20261223112330)",
     "description": "Reviews about book, film, music, podcast and game.",
     "languages": [
       "en"
@@ -42,7 +42,7 @@
     "proxied_thumbnail": "https://eggplant.place/m/config/2024/1/15/zSi9h6bAWx05WG0QFjRglP47HCs.webp",
     "blurhash": "",
     "icon": "https://eggplant.place/logo2.png",
-    "total_users": 1004,
+    "total_users": 1006,
     "last_week_users": 0,
     "approval_required": false,
     "language": "en",
@@ -120,7 +120,7 @@
     "proxied_thumbnail": "https://media.fantastika.social/config/2025/2/28/Z1Usn6g0S5l8jtgucRqrmQ9Qw8U.png",
     "blurhash": "",
     "icon": "https://fantastika.social/s/img/icon.png",
-    "total_users": 56,
+    "total_users": 57,
     "last_week_users": 0,
     "approval_required": false,
     "language": "en",
@@ -146,7 +146,7 @@
     "proxied_thumbnail": "https://garage.o00o.lol/media/config/2026/1/19/Pcp59J9AraXpWEeykVPJ2ADzVk8.jpg",
     "blurhash": "",
     "icon": "https://garage.o00o.lol/icon.png",
-    "total_users": 12,
+    "total_users": 13,
     "last_week_users": 0,
     "approval_required": false,
     "language": "en",
@@ -184,7 +184,7 @@
   {
     "domain": "film.upstairs.cn",
     "version": "neodb/0.12.9-cccec03-9fc8408-20260201190749",
-    "description": "",
+    "description": "Reviews about book, film, music, podcast and game.",
     "languages": [
       "en"
     ],
